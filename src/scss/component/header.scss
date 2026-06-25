@@ -1,0 +1,45 @@
+body{
+    font-family: "Noto Serif JP", sans-serif;
+    background: linear-gradient(to left, rgb(248, 250, 204), rgba(246, 247, 220, 0.5));
+    header{
+        position:relative;
+        .slide{
+            img{
+                width:100%;
+                height:40rem;
+                object-fit: cover;
+            }
+        }
+        .header_logo{
+            font-size: 5rem;
+            text-align: center;
+            padding:2rem 2rem;
+            font-weight: 700;
+            color:rgb(47, 23, 3);
+        }
+        nav{
+            position: absolute;
+            top:5%;
+            right:5%;
+            background: rgba(242, 249, 249, 0.7);
+            border-radius: 2rem;
+            padding: 2rem;
+            display: flex;
+            justify-content: flex-end;
+
+            .page{
+                display: flex;
+                gap: 5rem;
+                list-style: none;
+                margin: 0;
+                padding: 0rem 1rem;
+                li{
+                    list-style: none;
+                    color:rgb(47, 23, 3);
+                    font-size: 2rem;
+                }
+            }
+        }
+    }
+}
+

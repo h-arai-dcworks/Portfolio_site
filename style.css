@@ -1,0 +1,143 @@
+/* _reset.scss */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  line-height: 1.6;
+}
+
+/* _base.scss */
+body {
+  font-family: sans-serif;
+  color: #333;
+  background: #fff;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+body {
+  font-family: "Noto Serif JP", sans-serif;
+  background: linear-gradient(to left, rgb(248, 250, 204), rgba(246, 247, 220, 0.5));
+}
+body header {
+  position: relative;
+}
+body header .slide img {
+  width: 100%;
+  height: 40rem;
+  object-fit: cover;
+}
+body header .header_logo {
+  font-size: 5rem;
+  text-align: center;
+  padding: 2rem 2rem;
+  font-weight: 700;
+  color: rgb(47, 23, 3);
+}
+body header nav {
+  position: absolute;
+  top: 5%;
+  right: 5%;
+  background: rgba(242, 249, 249, 0.7);
+  border-radius: 2rem;
+  padding: 2rem;
+  display: flex;
+  justify-content: flex-end;
+}
+body header nav .page {
+  display: flex;
+  gap: 5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0rem 1rem;
+}
+body header nav .page li {
+  list-style: none;
+  color: rgb(47, 23, 3);
+  font-size: 2rem;
+}
+
+main .search-box {
+  padding: 3rem 3rem;
+  gap: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+main .search-box .search-box-title {
+  font-size: 3rem;
+  color: rgb(65, 32, 6);
+}
+main .search-box input {
+  width: 50rem;
+  height: 4rem;
+  border: none;
+  background: rgba(250, 249, 248, 0.9);
+  font-size: 2.5rem;
+  text-align: center;
+}
+main .search-box button {
+  width: 6rem;
+  height: 6rem;
+  background-color: rgba(250, 249, 248, 0.9);
+  border: none;
+  border-radius: 3rem;
+}
+main .search-box button svg {
+  width: 3rem;
+  height: 3rem;
+}
+main .l-container {
+  padding: 10rem;
+}
+main .l-container .category {
+  font-size: 3rem;
+  color: rgb(65, 32, 6);
+  padding: 1rem 0;
+}
+main .l-container .cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+  gap: 3rem;
+  font-size: 2rem;
+}
+main .l-container .cards .card {
+  height: 40rem;
+  background: white;
+  border-radius: 2rem;
+  overflow: hidden;
+}
+main .l-container .cards .card-title {
+  font-size: 2.5rem;
+  font-weight: 550;
+  line-height: 1;
+}
+main .l-container .cards .card:hover img {
+  transform: scale(1.2);
+}
+main .l-container .cards .card .img-warp {
+  height: 20rem;
+  overflow: hidden;
+}
+main .l-container .cards .card .img-warp img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+  transform-origin: top;
+}
+main .l-container .cards .card .card-content {
+  padding: 1rem;
+}
+
+/*# sourceMappingURL=style.css.map */
